@@ -64,23 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Reliant Forge is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Reliant Forge provides a cloud platform that offers tested releases, production monitoring, and a pass-or-fail verdict on every deploy, from the first commit. The service enables developers to trace breakages to code, supports free usage with an API key, and integrates with tools like Cal.com. It aims to simplify platform engineering for teams without dedicated platform resources, delivering reliable deployment pipelines and observability.
 
-**Areas:** Company
+**Areas:** Company · Cloud · Platform · Deployment · Monitoring
 
 ## Reliant Forge on APIs.io
 
 Everything profiled for Reliant Forge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reliantlabs-io/](https://apis.io/providers/reliantlabs-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Reliant Forge Reliant.engine.v1.Engine Approval Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-engineapprovalservice-api/) — EngineApprovalService is Reliant Engine's human in the loop (dev-docs/design/reliant-engine.md §4.4, D4): what an app's runs are waiting on a person for…
+- [Reliant Forge Reliant.engine.v1.Engine End User Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-engineenduserservice-api/) — EngineEndUserService manages an app's END USERS (dev-docs/design/reliant-engine.md §4.2, D3): the customer's own users, kept under the customer's…
+- [Reliant Forge Reliant.engine.v1.Engine Run Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-enginerunservice-api/) — EngineRunService starts a published workflow for one of the app's end users, reads and cancels its runs, and streams each run's events. The caller is the…
+- [Reliant Forge Reliant.engine.v1.Engine Usage Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-engineusageservice-api/) — EngineUsageService reads what the org's Engine runs cost, grouped by end user, workflow, run, model, day or Engine app, so the app can bill its own users…
+- [Reliant Forge Reliant.engine.v1.Engine Webhook Endpoint Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-enginewebhookendpointservice-api/) — EngineWebhookEndpointService registers the URLs an org's run events are delivered to (dev-docs/design/reliant-engine.md §3.4,…
+- [Reliant Forge Reliant.engine.v1.Engine Workflow Service API](https://apis.io/apis/reliantlabs-io/reliantlabs-io-reliant-engine-v1-engineworkflowservice-api/) — EngineWorkflowService is the app's published workflow catalog (dev-docs/design/reliant-engine.md §3.6, D6): workflows published by API, each publish an…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Reliant Forge Agentic Access](https://apis.io/agentic-access/reliantlabs-io/reliantlabs-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateSessionTokenRequest](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-create-session-token-request/)
+- [CreateSessionTokenResponse](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-create-session-token-response/)
+- [CreateWebhookEndpointRequest](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-create-webhook-endpoint-request/)
+- [PublishWorkflowRequest](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-publish-workflow-request/)
+- [StartRunRequest](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-start-run-request/)
+- [ValidateWorkflowResponse](https://apis.io/schemas/reliantlabs-io/reliantlabs-io-reliant-engine-v1-validate-workflow-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Reliantlabs Io Context](https://apis.io/jsonld/reliantlabs-io/reliantlabs-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Reliant Forge API Rules](https://apis.io/rules/reliantlabs-io/reliantlabs-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Reliant Forge Authentication](https://apis.io/security/reliantlabs-io/reliantlabs-io-authentication/)
+- [Reliant Forge Domain Security](https://apis.io/security/reliantlabs-io/reliantlabs-io-domain-security/)
+- [Reliant Forge Vulnerability Disclosure](https://apis.io/security/reliantlabs-io/reliantlabs-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Reliant Forge Plans Pricing](https://apis.io/plans/reliantlabs-io/reliantlabs-io-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://reliantlabs.io/)
+- [Documentation](https://docs.reliantlabs.io/)
+- [Getting started](https://docs.reliantlabs.io/getting-started/deploy-your-app)
+- [API reference](https://docs.reliantlabs.io/sdk/reference)
+- [Pricing](https://reliantlabs.io/pricing)
+- [Changelog](https://docs.reliantlabs.io/changelog)
+- [Blog](https://reliantlabs.io/blog)
+- [Security](https://reliantlabs.io/security)
+- [Terms of service](https://reliantlabs.io/terms)
+- [Privacy policy](https://reliantlabs.io/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/reliantlabs-io/](https://apis.io/providers/reliantlabs-io/).
+**Kin Score 4.7** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 15.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reliantlabs-io/](https://apis.io/providers/reliantlabs-io/).
 
 ## How this profile is made
 
